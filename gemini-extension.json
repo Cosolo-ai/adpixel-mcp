@@ -1,0 +1,10 @@
+{
+  "name": "adpixel",
+  "version": "0.1.0",
+  "description": "True blended ROAS vs. ad platform claims",
+  "mcpServers": {
+    "adpixel": {
+      "httpUrl": "https://ad.loudpixel.ai/mcp"
+    }
+  }
+}
